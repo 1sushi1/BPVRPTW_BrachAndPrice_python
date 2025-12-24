@@ -7,9 +7,6 @@ from algo.branch_and_bound import BranchAndBound
 from algo.params_vrp import ParamsVRP
 
 
-
-
-
 def main():
     # 2. 记录开始时间
     start_time = time.time()
